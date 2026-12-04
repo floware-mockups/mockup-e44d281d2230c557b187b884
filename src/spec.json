@@ -1,0 +1,340 @@
+{
+  "title": "Gestione delle prenotazioni delle sale",
+  "description": "Organizza le richieste di utilizzo, verifica la disponibilità e le tariffe, registra le prenotazioni e monitora l’occupazione delle sale. I dati e i documenti di esempio sono inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "occupazione-sale",
+      "title": "Occupazione sale",
+      "description": "Panoramica delle richieste e delle prenotazioni confermate. Le date confermate rendono la sala indisponibile per il periodo indicato.",
+      "metrics": [
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Sale occupate nel periodo",
+          "value": "2"
+        },
+        {
+          "label": "Richieste da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Occupazione del mese",
+          "value": "68%"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Data",
+        "Fascia",
+        "Stato",
+        "Occupazione"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "12/06/2026",
+          "Intera giornata",
+          "Confermata",
+          "Alta"
+        ],
+        [
+          "Sala Vela",
+          "12/06/2026",
+          "Mezza giornata",
+          "Confermata",
+          "Media"
+        ],
+        [
+          "Sala Nubi",
+          "13/06/2026",
+          "Intera giornata",
+          "Da verificare",
+          "Bassa"
+        ],
+        [
+          "Sala Lumo",
+          "14/06/2026",
+          "Mezza giornata",
+          "Da verificare",
+          "Alta"
+        ],
+        [
+          "Sala Vela",
+          "15/06/2026",
+          "Intera giornata",
+          "Confermata",
+          "Media"
+        ],
+        [
+          "Sala Nubi",
+          "16/06/2026",
+          "Mezza giornata",
+          "Disponibile",
+          "Bassa"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Data",
+        "Fascia",
+        "Stato",
+        "Occupazione"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Raccogli i dati essenziali dell’istanza e segui le richieste mentre vengono verificate.",
+      "metrics": [
+        {
+          "label": "Richieste ricevute",
+          "value": "8"
+        },
+        {
+          "label": "In verifica",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Fascia",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "PR-26041",
+          "Compagnia Lumo",
+          "Sala Nubi",
+          "13/06/2026",
+          "Intera giornata",
+          "In verifica"
+        ],
+        [
+          "PR-26042",
+          "Circolo Vela",
+          "Sala Lumo",
+          "14/06/2026",
+          "Mezza giornata",
+          "In verifica"
+        ],
+        [
+          "PR-26043",
+          "Gruppo Nubi",
+          "Sala Vela",
+          "15/06/2026",
+          "Intera giornata",
+          "Accolta"
+        ],
+        [
+          "PR-26044",
+          "Atelier Lumo",
+          "Sala Nubi",
+          "16/06/2026",
+          "Mezza giornata",
+          "Accolta"
+        ],
+        [
+          "PR-26045",
+          "Associazione Vela",
+          "Sala Lumo",
+          "17/06/2026",
+          "Intera giornata",
+          "Da integrare"
+        ],
+        [
+          "PR-26046",
+          "Collettivo Nubi",
+          "Sala Vela",
+          "18/06/2026",
+          "Mezza giornata",
+          "Accolta"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Fascia",
+        "Stato"
+      ]
+    },
+    {
+      "id": "tariffe-sale",
+      "title": "Tariffe delle sale",
+      "description": "Consulta le tariffe di esempio per ciascuna sala e fascia di utilizzo.",
+      "metrics": [
+        {
+          "label": "Sale a tariffario",
+          "value": "3"
+        },
+        {
+          "label": "Fasce disponibili",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Fascia",
+        "Tariffa",
+        "Validità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "Intera giornata",
+          "€ 240",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Lumo",
+          "Mezza giornata",
+          "€ 140",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "Intera giornata",
+          "€ 210",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "Mezza giornata",
+          "€ 125",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Nubi",
+          "Intera giornata",
+          "€ 180",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Nubi",
+          "Mezza giornata",
+          "€ 105",
+          "Anno 2026",
+          "Attiva"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Fascia",
+        "Tariffa",
+        "Validità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "atti-e-accertamenti",
+      "title": "Atti e accertamenti",
+      "description": "Tieni traccia della predisposizione della determina, dell’accertamento dell’entrata e dello stato del pagamento.",
+      "metrics": [
+        {
+          "label": "Determine predisposte",
+          "value": "4"
+        },
+        {
+          "label": "Accertamenti da completare",
+          "value": "2"
+        },
+        {
+          "label": "Pagamenti registrati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Sala",
+        "Determina",
+        "Accertamento",
+        "Importo",
+        "Pagamento",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "PR-26043",
+          "Sala Vela",
+          "Predisposta",
+          "Registrato",
+          "€ 210",
+          "In attesa",
+          "Da completare"
+        ],
+        [
+          "PR-26044",
+          "Sala Nubi",
+          "Predisposta",
+          "Registrato",
+          "€ 105",
+          "Registrato",
+          "Completata"
+        ],
+        [
+          "PR-26047",
+          "Sala Lumo",
+          "Da predisporre",
+          "Da registrare",
+          "€ 240",
+          "Non avviato",
+          "In lavorazione"
+        ],
+        [
+          "PR-26048",
+          "Sala Vela",
+          "Predisposta",
+          "Da registrare",
+          "€ 125",
+          "Non avviato",
+          "In lavorazione"
+        ],
+        [
+          "PR-26049",
+          "Sala Nubi",
+          "Predisposta",
+          "Registrato",
+          "€ 180",
+          "In attesa",
+          "Da completare"
+        ],
+        [
+          "PR-26050",
+          "Sala Lumo",
+          "Predisposta",
+          "Registrato",
+          "€ 140",
+          "Registrato",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Sala",
+        "Determina",
+        "Accertamento",
+        "Importo",
+        "Pagamento",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda",
+  "theme": {
+    "palette": "prugna",
+    "fonts": "editoriale"
+  }
+}
