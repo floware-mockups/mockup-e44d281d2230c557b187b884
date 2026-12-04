@@ -33,31 +33,19 @@
       ],
       "rows": [
         [
-          "Sala Lumo",
+          "Perlasca",
           "—",
           "—",
           "Disponibile"
         ],
         [
-          "Sala Vela",
+          "Casa delle associazioni",
           "—",
           "—",
           "Disponibile"
         ],
         [
-          "Sala Nubi",
-          "—",
-          "—",
-          "Disponibile"
-        ],
-        [
-          "Sala Quercia",
-          "—",
-          "—",
-          "Disponibile"
-        ],
-        [
-          "Sala Aurora",
+          "Isola dell’Abbà",
           "—",
           "—",
           "Disponibile"
@@ -76,11 +64,9 @@
           {
             "column": 0,
             "options": [
-              "Sala Lumo",
-              "Sala Vela",
-              "Sala Nubi",
-              "Sala Quercia",
-              "Sala Aurora"
+              "Perlasca",
+              "Casa delle associazioni",
+              "Isola dell’Abbà"
             ],
             "validation": {
               "message": "Seleziona una sala."
@@ -96,8 +82,9 @@
           {
             "column": 2,
             "options": [
-              "Intera giornata",
-              "Mezza giornata"
+              "Giornata intera",
+              "Mezza giornata",
+              "Vantaggio economico"
             ],
             "validation": {
               "message": "Seleziona una fascia."
@@ -231,11 +218,17 @@
           {
             "column": 2,
             "options": [
-              "Sala Lumo",
-              "Sala Vela",
-              "Sala Nubi",
-              "Sala Quercia",
-              "Sala Aurora"
+              "Perlasca",
+              "Casa delle associazioni",
+              "Isola dell’Abbà"
+            ]
+          },
+          {
+            "column": 4,
+            "options": [
+              "Giornata intera",
+              "Mezza giornata",
+              "Vantaggio economico"
             ]
           }
         ]
@@ -260,87 +253,69 @@
         "Sala",
         "Fascia",
         "Tariffa",
-        "Validità",
-        "Stato"
+        "Validità"
       ],
       "rows": [
         [
-          "Sala Lumo",
-          "Intera giornata",
-          "€ 240",
-          "Anno 2026",
-          "Attiva"
+          "Perlasca",
+          "Giornata intera",
+          "€ 150",
+          "Anno 2026"
         ],
         [
-          "Sala Lumo",
+          "Perlasca",
           "Mezza giornata",
-          "€ 140",
-          "Anno 2026",
-          "Attiva"
+          "€ 120",
+          "Anno 2026"
         ],
         [
-          "Sala Vela",
-          "Intera giornata",
-          "€ 210",
-          "Anno 2026",
-          "Attiva"
+          "Perlasca",
+          "Vantaggio economico",
+          "€ 0",
+          "Anno 2026"
         ],
         [
-          "Sala Vela",
+          "Casa delle associazioni",
+          "Giornata intera",
+          "€ 150",
+          "Anno 2026"
+        ],
+        [
+          "Casa delle associazioni",
           "Mezza giornata",
-          "€ 125",
-          "Anno 2026",
-          "Attiva"
+          "€ 120",
+          "Anno 2026"
         ],
         [
-          "Sala Nubi",
-          "Intera giornata",
-          "€ 180",
-          "Anno 2026",
-          "Attiva"
+          "Casa delle associazioni",
+          "Vantaggio economico",
+          "€ 0",
+          "Anno 2026"
         ],
         [
-          "Sala Nubi",
+          "Isola dell’Abbà",
+          "Giornata intera",
+          "€ 150",
+          "Anno 2026"
+        ],
+        [
+          "Isola dell’Abbà",
           "Mezza giornata",
-          "€ 105",
-          "Anno 2026",
-          "Attiva"
+          "€ 120",
+          "Anno 2026"
         ],
         [
-          "Sala Quercia",
-          "Intera giornata",
-          "€ 195",
-          "Anno 2026",
-          "Attiva"
-        ],
-        [
-          "Sala Quercia",
-          "Mezza giornata",
-          "€ 115",
-          "Anno 2026",
-          "Attiva"
-        ],
-        [
-          "Sala Aurora",
-          "Intera giornata",
-          "€ 225",
-          "Anno 2026",
-          "Attiva"
-        ],
-        [
-          "Sala Aurora",
-          "Mezza giornata",
-          "€ 130",
-          "Anno 2026",
-          "Attiva"
+          "Isola dell’Abbà",
+          "Vantaggio economico",
+          "€ 0",
+          "Anno 2026"
         ]
       ],
       "form": [
         "Sala",
         "Fascia",
         "Tariffa",
-        "Validità",
-        "Stato"
+        "Validità"
       ]
     },
     {
