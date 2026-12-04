@@ -29,60 +29,97 @@
         "Sala",
         "Data",
         "Fascia",
-        "Stato",
-        "Occupazione"
+        "Stato"
       ],
       "rows": [
         [
           "Sala Lumo",
           "12/06/2026",
           "Intera giornata",
-          "Confermata",
-          "Alta"
+          "Confermata"
         ],
         [
           "Sala Vela",
           "12/06/2026",
           "Mezza giornata",
-          "Confermata",
-          "Media"
+          "Confermata"
         ],
         [
           "Sala Nubi",
           "13/06/2026",
           "Intera giornata",
-          "Da verificare",
-          "Bassa"
+          "Da verificare"
         ],
         [
           "Sala Lumo",
           "14/06/2026",
           "Mezza giornata",
-          "Da verificare",
-          "Alta"
+          "Da verificare"
         ],
         [
           "Sala Vela",
           "15/06/2026",
           "Intera giornata",
-          "Confermata",
-          "Media"
+          "Confermata"
         ],
         [
           "Sala Nubi",
           "16/06/2026",
           "Mezza giornata",
-          "Disponibile",
-          "Bassa"
+          "Disponibile"
         ]
       ],
       "form": [
         "Sala",
         "Data",
         "Fascia",
-        "Stato",
-        "Occupazione"
-      ]
+        "Stato"
+      ],
+      "statusColumn": 3,
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 0,
+            "options": [
+              "Sala Lumo",
+              "Sala Vela",
+              "Sala Nubi"
+            ],
+            "validation": {
+              "message": "Seleziona una sala."
+            }
+          },
+          {
+            "column": 1,
+            "validation": {
+              "kind": "date",
+              "message": "Indica una data valida."
+            }
+          },
+          {
+            "column": 2,
+            "options": [
+              "Intera giornata",
+              "Mezza giornata"
+            ],
+            "validation": {
+              "message": "Seleziona una fascia."
+            }
+          },
+          {
+            "column": 3,
+            "options": [
+              "Da verificare",
+              "Confermata",
+              "Disponibile"
+            ],
+            "validation": {
+              "message": "Seleziona uno stato."
+            }
+          }
+        ]
+      }
     },
     {
       "id": "richieste-prenotazione",
