@@ -6,15 +6,15 @@
     {
       "id": "occupazione-sale",
       "title": "Occupazione sale",
-      "description": "Panoramica delle richieste e delle prenotazioni confermate. Le date confermate rendono la sala indisponibile per il periodo indicato.",
+      "description": "Cinque sale disponibili da prenotare di volta in volta. Inserisci data e fascia quando registri una prenotazione.",
       "metrics": [
         {
           "label": "Sale disponibili",
-          "value": "3"
+          "value": "5"
         },
         {
           "label": "Sale occupate nel periodo",
-          "value": "2"
+          "value": "0"
         },
         {
           "label": "Richieste da verificare",
@@ -34,38 +34,32 @@
       "rows": [
         [
           "Sala Lumo",
-          "12/06/2026",
-          "Intera giornata",
-          "Confermata"
+          "—",
+          "—",
+          "Disponibile"
         ],
         [
           "Sala Vela",
-          "12/06/2026",
-          "Mezza giornata",
-          "Confermata"
+          "—",
+          "—",
+          "Disponibile"
         ],
         [
           "Sala Nubi",
-          "13/06/2026",
-          "Intera giornata",
-          "Da verificare"
+          "—",
+          "—",
+          "Disponibile"
         ],
         [
-          "Sala Lumo",
-          "14/06/2026",
-          "Mezza giornata",
-          "Da verificare"
+          "Sala Quercia",
+          "—",
+          "—",
+          "Disponibile"
         ],
         [
-          "Sala Vela",
-          "15/06/2026",
-          "Intera giornata",
-          "Confermata"
-        ],
-        [
-          "Sala Nubi",
-          "16/06/2026",
-          "Mezza giornata",
+          "Sala Aurora",
+          "—",
+          "—",
           "Disponibile"
         ]
       ],
@@ -84,7 +78,9 @@
             "options": [
               "Sala Lumo",
               "Sala Vela",
-              "Sala Nubi"
+              "Sala Nubi",
+              "Sala Quercia",
+              "Sala Aurora"
             ],
             "validation": {
               "message": "Seleziona una sala."
@@ -133,6 +129,10 @@
         {
           "label": "In verifica",
           "value": "2"
+        },
+        {
+          "label": "Importo complessivo di esempio",
+          "value": "€ 1.000"
         }
       ],
       "columns": [
@@ -141,7 +141,10 @@
         "Sala",
         "Data",
         "Fascia",
-        "Stato"
+        "Stato",
+        "Ora inizio",
+        "Ora fine",
+        "Importo"
       ],
       "rows": [
         [
@@ -150,7 +153,10 @@
           "Sala Nubi",
           "13/06/2026",
           "Intera giornata",
-          "In verifica"
+          "In verifica",
+          "09:00",
+          "18:00",
+          "€ 180"
         ],
         [
           "PR-26042",
@@ -158,7 +164,10 @@
           "Sala Lumo",
           "14/06/2026",
           "Mezza giornata",
-          "In verifica"
+          "In verifica",
+          "14:00",
+          "18:00",
+          "€ 140"
         ],
         [
           "PR-26043",
@@ -166,7 +175,10 @@
           "Sala Vela",
           "15/06/2026",
           "Intera giornata",
-          "Accolta"
+          "Accolta",
+          "09:00",
+          "18:00",
+          "€ 210"
         ],
         [
           "PR-26044",
@@ -174,7 +186,10 @@
           "Sala Nubi",
           "16/06/2026",
           "Mezza giornata",
-          "Accolta"
+          "Accolta",
+          "14:00",
+          "18:00",
+          "€ 105"
         ],
         [
           "PR-26045",
@@ -182,7 +197,10 @@
           "Sala Lumo",
           "17/06/2026",
           "Intera giornata",
-          "Da integrare"
+          "Da integrare",
+          "09:00",
+          "18:00",
+          "€ 240"
         ],
         [
           "PR-26046",
@@ -190,7 +208,10 @@
           "Sala Vela",
           "18/06/2026",
           "Mezza giornata",
-          "Accolta"
+          "Accolta",
+          "14:00",
+          "18:00",
+          "€ 125"
         ]
       ],
       "form": [
@@ -199,8 +220,27 @@
         "Sala",
         "Data",
         "Fascia",
-        "Stato"
-      ]
+        "Stato",
+        "Ora inizio",
+        "Ora fine",
+        "Importo"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 2,
+            "options": [
+              "Sala Lumo",
+              "Sala Vela",
+              "Sala Nubi",
+              "Sala Quercia",
+              "Sala Aurora"
+            ]
+          }
+        ]
+      },
+      "chartColumn": 2
     },
     {
       "id": "tariffe-sale",
@@ -209,7 +249,7 @@
       "metrics": [
         {
           "label": "Sale a tariffario",
-          "value": "3"
+          "value": "5"
         },
         {
           "label": "Fasce disponibili",
@@ -263,6 +303,34 @@
           "Sala Nubi",
           "Mezza giornata",
           "€ 105",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Quercia",
+          "Intera giornata",
+          "€ 195",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Quercia",
+          "Mezza giornata",
+          "€ 115",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Aurora",
+          "Intera giornata",
+          "€ 225",
+          "Anno 2026",
+          "Attiva"
+        ],
+        [
+          "Sala Aurora",
+          "Mezza giornata",
+          "€ 130",
           "Anno 2026",
           "Attiva"
         ]
@@ -369,9 +437,37 @@
       ]
     }
   ],
-  "layout": "agenda",
+  "layout": "cruscotto",
   "theme": {
     "palette": "prugna",
     "fonts": "editoriale"
-  }
+  },
+  "custom": [
+    {
+      "name": "AvvisoSovrapposizione",
+      "title": "Controllo sovrapposizioni",
+      "description": "Segnala sulla richiesta successiva le sovrapposizioni di sala, data e orari.",
+      "role": "cell",
+      "pageId": "richieste-prenotazione",
+      "column": "Numero pratica"
+    },
+    {
+      "name": "ConfermaPrenotazione",
+      "title": "Verifica prima dell’aggiunta",
+      "description": "Mostra le richieste sovrapposte prima di confermare una nuova registrazione.",
+      "role": "confirm",
+      "pageId": "richieste-prenotazione",
+      "events": [
+        "add"
+      ]
+    },
+    {
+      "name": "CruscottoPrenotazioni",
+      "title": "Importi e statistiche delle prenotazioni",
+      "description": "Calcola gli importi dal tariffario e aggiorna totale, statistiche e colonna Importo.",
+      "role": "section",
+      "pageId": "richieste-prenotazione",
+      "position": "top"
+    }
+  ]
 }
